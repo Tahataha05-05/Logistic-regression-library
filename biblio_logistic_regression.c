@@ -48,6 +48,9 @@ void descente_de_gradient(float *x,float *y,int N,float a,float *w_out,float *b_
      float db = gradient_db(y, h, N);
      w = w - a * dw;
      b = b - a * db;
+     }
+    w_out=w;
+    b_out=b
 }
 }
 
